@@ -139,8 +139,14 @@ A failed authenticity check requires action:
 
 As per subject requirements, we are required to use **VirtualBox** as our hypervisor software.
 
+- [Download VirtualBox for Linux](https://www.virtualbox.org/wiki/Linux_Downloads) or use your distribuition's package manager
+
 > *For Apple silicon Macs (M1 and later), you might want to use [UTM](https://mac.getutm.app/) instead.*
 
 ### 2.2 Create a new VM in VirtualBox
 
-// ...
+[2.2.1 New VM in VirtualBox](attachments/new-vm-in-virtualbox.png)
+
+[2.2.2 New VM: Hardware settings](attachments/new-vm-hardware.png)
+
+#todo
