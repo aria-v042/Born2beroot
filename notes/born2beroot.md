@@ -149,12 +149,12 @@ In VirtualBox, create a **new** virtual machine.
 
 ![Create virtual machine in VirtualBox](attachments/create-vm-in-virtualbox.png)
 
-Configure VM name, folder and Operating System type:
+Configure VM name, folder and Operating System type.
 
 ![Configure VM name, folder and OS type](attachments/new-vm-name-and-os.png)
 
-Set base memory allocation and virtual CPU count
+Set base memory allocation and virtual CPU count.
 
-- 1024 MB recommended, or 2048 for better performance
+- **Recommended:** 1024MB (1GB) minimum, 2048MB (2GB) for better performance
 
 ![New VM: Hardware settings](attachments/new-vm-hardware.png)
