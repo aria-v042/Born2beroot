@@ -151,9 +151,10 @@ In VirtualBox, create a **new** virtual machine.
 
 Configure VM name, folder and Operating System type:
 
-> Name: Born2beroot; Folder: <VM location>; Type: Linux;
-
 ![Configure VM name, folder and OS type](attachments/new-vm-name-and-os.png)
 
+Set base memory allocation and virtual CPU count
+
+- 1024 MB recommended, or 2048 for better performance
 
 ![New VM: Hardware settings](attachments/new-vm-hardware.png)
