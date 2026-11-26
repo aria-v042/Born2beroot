@@ -145,8 +145,8 @@ As per subject requirements, we are required to use **VirtualBox** as our hyperv
 
 ### 2.2 Create a new VM in VirtualBox
 
-[2.2.1 New VM in VirtualBox](attachments/new-vm-in-virtualbox.png)
-
-[2.2.2 New VM: Hardware settings](attachments/new-vm-hardware.png)
+#todo
+![2.2.1 New VM in VirtualBox](attachments/new-vm-in-virtualbox.png)
 
 #todo
+![2.2.2 New VM: Hardware settings](attachments/new-vm-hardware.png)
