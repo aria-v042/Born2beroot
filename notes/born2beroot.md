@@ -1,4 +1,4 @@
-# Born2beRoot - Writeup by ***aria***
+# Born2beroot - Writeup by ***aria***
 ***frodrig2** - September 2026 - Project Version 5.2*
 
 # Index

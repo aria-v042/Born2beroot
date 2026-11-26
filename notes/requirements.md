@@ -1,4 +1,4 @@
-# Born2beRoot - Subject requirements
+# Born2beroot - Subject requirements
 
 "You can do anything you want to do. This is your world."
 

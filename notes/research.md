@@ -1,4 +1,4 @@
-# Born2beRoot - Research
+# Born2beroot - Research
 
 ## Debian vs Rocky Linux
 
