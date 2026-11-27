@@ -1,10 +1,10 @@
-# Born2beroot - Research
+# Born2beroot - Theory and Concepts
 
-## Debian vs Rocky Linux
+## Operating System - Debian vs Rocky Linux
 
 ### Debian GNU/Linux
 
-// TODO
+#todo
 
 ### Rocky Linux
 
@@ -13,13 +13,15 @@
 A free and open source downstream release of [Red Hat Enterprise Linux
 (RHEL)](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)
 
-// TODO
+- implements **SELinux** (Security Enhanced Linux)
+
+#todo
 
 ## AppArmor vs SELinux
 
 ### AppArmor
 
-// TODO
+#todo
 
 ### SELinux
 
@@ -35,14 +37,18 @@ A free and open source downstream release of [Red Hat Enterprise Linux
 
 #### Mandatory Access Control (MAC)
 
-With **Discretionary Access Control (DAC)**, access is restricted based on the
-identity of users and/or groups alone (rwx permissions) -- This is the Linux and
-Unix historical default.
+**Discretionary Access Control (DAC)** - the Linux and Unix historical default -
+is when access to resources is restricted based on the identity of users and/or
+groups alone (the `rwx` style of permissions).
 
-- users can execute `chmod +rwx` on their home directory if they want; nothing
-  will prevent other users or processes from accessing all contents of their
-  home directory
-- the `root` user is omnipotent
+Disadvantages of DAC:
+- if the owner of a file or directory gives it inappropriate permissions, the
+  system does nothing else to prevent unintended access. E.g. users can execute
+  `chmod +rwx` on their home directory if they want; nothing will prevent other
+  users or processes from accessing and modifying all contents of their home
+  directory.
+- the `root` user is omnipotent: if a malicious actor gains `root` access, they
+  can do a lot of damage.
 
 
 **Mandatory Access Control (MAC)** implements the ability to limit access based
@@ -56,12 +62,19 @@ on administratively set and fixed policy.
 **SELinux** provides mandatory access control.
 
 
-## VirtualBox vs UTM
+## Hypervisor
 
-### VirtualBox
+### Bare-metal vs hosted
 
-// TODO
+#todo
 
-### UTM
 
-// TODO
+### VirtualBox vs UTM
+
+#### VirtualBox
+
+#todo
+
+#### UTM
+
+#todo
