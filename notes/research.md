@@ -38,8 +38,8 @@ A free and open source downstream release of [Red Hat Enterprise Linux
 #### Mandatory Access Control (MAC)
 
 **Discretionary Access Control (DAC)** - the Linux and Unix historical default -
-is when access to resources is restricted based on the identity of users and/or
-groups alone (the `rwx` style of permissions).
+restricts access to resources based on the identity of users and/or
+groups alone --> `rwx` style of permissions.
 
 Disadvantages of DAC:
 - if the owner of a file or directory gives it inappropriate permissions, the
