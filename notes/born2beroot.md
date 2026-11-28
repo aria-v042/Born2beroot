@@ -9,6 +9,7 @@
         - [Verify the SHA-512 checksum](#verify-the-sha-512-checksum)
         - [Verify signing key of the checksum file](#verify-signing-key-of-the-checksum-file)
         - [In case of failed authenticity verification](#in-case-of-failed-authenticity-verification)
+- [2. Create the Virtual Machine](#2-create-the-virtual-machine)
 
 # Debian GNU/Linux
 
@@ -40,13 +41,13 @@ base system and fetch the remaining packages over the Internet.
 
     > The file named `debian-x.x.x-amd64-netinst.iso`
 
-
+---
 ### Recommended: Verify authenticity of the image file
 
 Use the available checksum files to confirm that the downloaded image is the one
 created and released by Debian and has not been corruped or tampered with.
 
-- [Download Debian -- get latest release's checksum files](https://www.debian.org/download)
+- [Get latest release's checksum files](https://www.debian.org/download)
 
     > Right-click links `SHA512SUMS` and `Signature`/`SHA512SUMS.sign` and
     > select *"Save Link As..."*
@@ -133,17 +134,18 @@ A failed authenticity check requires action:
     - If the failure persists and is reproducible, report it to the **Debian
       Security Team** (security@debian.org)
 
+---
 ## 2. Create the virtual machine
 
-### 2.1 If necessary, install VirtualBox
+##### If necessary, install VirtualBox.
 
 As per subject requirements, we are required to use **VirtualBox** as our hypervisor software.
 
 - [Download VirtualBox for Linux](https://www.virtualbox.org/wiki/Linux_Downloads) or use your distribuition's package manager
 
-> *For Apple silicon Macs (M1 and later), you might want to use [UTM](https://mac.getutm.app/) instead.*
+> ***Note:** For Apple silicon Macs (M1 and later), you might want to use [UTM](https://mac.getutm.app/) instead.*
 
-### 2.2 Create a new VM in VirtualBox
+### Create a new VM in VirtualBox
 
 In VirtualBox, create a **new** virtual machine.
 
@@ -158,3 +160,8 @@ Set base memory allocation and virtual CPU count.
 - **Recommended:** 1024MB (1GB) minimum, 2048MB (2GB) for better performance
 
 ![New VM: Hardware settings](attachments/new-vm-hardware.png)
+
+Create virtual hard disk.
+
+#todo
+- **Recommended:** 8GB for base project, 30GB with the bonus part
